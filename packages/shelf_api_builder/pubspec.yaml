@@ -20,10 +20,10 @@ platforms:
 
 dependencies:
   analyzer: ">=13.3.0 <15.0.0"
-  build: ^4.0.11
+  build: ">=4.0.11 <6.0.0"
   build_config: ^1.3.3
   code_builder: ^4.13.0
-  dart_test_tools: ^8.2.1
+  dart_test_tools: ^8.4.0+1
   meta: ^1.19.0
   path: ^1.9.1
   shelf: ^1.4.3
