@@ -9,7 +9,7 @@ workspace:
   - packages/shelf_api_builder
 
 dev_dependencies:
-  dart_test_tools: ^8.4.0+1
+  dart_test_tools: ^8.4.2
 
 renovate:
   pre_build_command: cd packages/shelf_api && dart run build_runner build
